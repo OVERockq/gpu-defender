@@ -1,0 +1,8 @@
+[Unit]
+Description=GPU guard report sender
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/gpu-guard-report.sh
+

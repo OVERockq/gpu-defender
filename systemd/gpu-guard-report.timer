@@ -1,0 +1,11 @@
+[Unit]
+Description=Run GPU Guard report daily
+
+[Timer]
+OnCalendar=*-*-* 09:00:00
+Persistent=true
+Unit=gpu-guard-report.service
+
+[Install]
+WantedBy=timers.target
+

@@ -1,0 +1,13 @@
+[Unit]
+Description=GPU misuse detector and enforcer
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/gpu-guard.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+

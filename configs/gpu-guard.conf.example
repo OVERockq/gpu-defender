@@ -1,0 +1,30 @@
+# Core monitor options
+CHECK_INTERVAL_SEC=60
+WINDOW_SIZE=30
+SM_THRESHOLD=90
+TENSOR_THRESHOLD=5
+KILL_ENABLED=1
+
+# Webhooks
+ALERT_WEBHOOK_URL=""
+REPORT_WEBHOOK_URL=""
+
+# Reporting
+REPORT_ENABLED=1
+REPORT_TIME="09:00"
+
+# Storage
+INCIDENT_DIR="/var/log/gpu-guard/incidents"
+STATE_DIR="/var/lib/gpu-guard"
+LOG_FILE="/var/log/gpu-guard/gpu-guard.log"
+
+# Optional utilization policy guard (default ON)
+UTIL_GUARD_ENABLED=1
+UTIL_GUARD_SCOPE="daily"        # daily | rolling
+UTIL_GUARD_TARGET_SM=40
+UTIL_GUARD_MIN_SM=30
+UTIL_GUARD_MAX_SM=95
+UTIL_GUARD_WINDOW_MIN=1440       # used only when scope=rolling
+UTIL_GUARD_ALERT_COOLDOWN_MIN=180
+UTIL_GUARD_WEBHOOK_URL=""       # fallback: ALERT_WEBHOOK_URL -> REPORT_WEBHOOK_URL
+
